@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saturn V vs Starship: Contractor Network Analysis</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            width: 100%;
+        }
+        
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+        }
+        
+        .header h1 {
+            font-size: 3em;
+            font-weight: 700;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .header p {
+            font-size: 1.3em;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+        
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 35px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+        
+        .card-icon {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        
+        .card h2 {
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+        
+        .card p {
+            color: #7f8c8d;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        
+        .card .meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 20px;
+            border-top: 2px solid #ecf0f1;
+            font-size: 0.9em;
+        }
+        
+        .card .meta .count {
+            font-weight: bold;
+            color: #667eea;
+            font-size: 1.2em;
+        }
+        
+        .card .meta .label {
+            color: #95a5a6;
+        }
+        
+        .card .arrow {
+            font-size: 1.5em;
+            color: #667eea;
+        }
+        
+        .comparison-card {
+            background: white;
+            border-radius: 15px;
+            padding: 35px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+        
+        .comparison-card h2 {
+            font-size: 2em;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        
+        .comparison-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 30px 0;
+        }
+        
+        .stat-box {
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+        
+        .stat-box .label {
+            font-size: 0.9em;
+            color: #7f8c8d;
+            margin-bottom: 10px;
+        }
+        
+        .stat-box .value {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #667eea;
+        }
+        
+        .insight {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            text-align: left;
+        }
+        
+        .insight p {
+            color: #856404;
+            line-height: 1.6;
+        }
+        
+        .footer {
+            text-align: center;
+            color: white;
+            opacity: 0.8;
+            margin-top: 40px;
+        }
+        
+        .footer a {
+            color: white;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 Saturn V vs Starship</h1>
+            <p>Visualizing the Evolution of American Aerospace Manufacturing</p>
+            <p style="font-size: 1em; margin-top: 10px;">From Distributed Networks to Vertical Integration</p>
+        </div>
+        
+        <div class="cards-grid">
+            <a href="saturn_v_map.html" class="card">
+                <div class="card-icon">🗺️</div>
+                <h2>Saturn V Contractors</h2>
+                <p>Interactive map showing the distributed industrial base that built America's moon rocket across hundreds of specialized subcontractors.</p>
+                <div class="meta">
+                    <div>
+                        <div class="count">272</div>
+                        <div class="label">Major Contractors</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </div>
+            </a>
+            
+            <a href="starship_map.html" class="card">
+                <div class="card-icon">🏭</div>
+                <h2>Starship Facilities</h2>
+                <p>SpaceX's centralized approach to building the world's largest rocket through vertical integration and in-house production.</p>
+                <div class="meta">
+                    <div>
+                        <div class="count">7</div>
+                        <div class="label">Major Facilities</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </div>
+            </a>
+            
+            <a href="statistics.html" class="card">
+                <div class="card-icon">📊</div>
+                <h2>Statistical Analysis</h2>
+                <p>Side-by-side comparison revealing the dramatic shift from NASA's distributed contractor model to SpaceX's centralized production.</p>
+                <div class="meta">
+                    <div>
+                        <div class="count">39×</div>
+                        <div class="label">More Organizations</div>
+                    </div>
+                    <div class="arrow">→</div>
+                </div>
+            </a>
+        </div>
+        
+        <div class="comparison-card">
+            <h2>The Centralization Story</h2>
+            <div class="comparison-stats">
+                <div class="stat-box">
+                    <div class="label">Saturn V (1960s)</div>
+                    <div class="value">272</div>
+                    <div class="label">Organizations across 20+ states</div>
+                </div>
+                <div class="stat-box">
+                    <div class="label">Starship (2020s)</div>
+                    <div class="value">7</div>
+                    <div class="label">Facilities in 3 states</div>
+                </div>
+            </div>
+            <div class="insight">
+                <p><strong>Key Insight:</strong> Saturn V represented NASA's Cold War strategy of building political support through distributed industrial participation. Starship embodies SpaceX's Silicon Valley ethos of vertical integration, rapid iteration, and centralized control. Both achieved extraordinary engineering feats, but through fundamentally different organizational models.</p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Data Sources: <a href="https://history.nasa.gov/SP-4206/app-e.html" target="_blank">NASA SP-4206, Appendix E</a> | SpaceX Public Information</p>
+            <p style="margin-top: 10px;">Built with Plotly, Python, and OpenStreetMap geocoding</p>
+        </div>
+    </div>
+</body>
+</html>
+

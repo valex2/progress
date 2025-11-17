@@ -1,0 +1,541 @@
+{
+  "Jackson, MI": {
+    "lat": 42.2416466,
+    "lon": -84.425589
+  },
+  "Dallas, TX": {
+    "lat": 32.7762719,
+    "lon": -96.7968559
+  },
+  "Phoenix, AZ": {
+    "lat": 33.4484367,
+    "lon": -112.074141
+  },
+  "Ann Arbor, MI": {
+    "lat": 42.2813722,
+    "lon": -83.7484616
+  },
+  "Los Alamitos, CA": {
+    "lat": 33.8038865,
+    "lon": -118.0772433
+  },
+  "Davenport, IA": {
+    "lat": 41.5235808,
+    "lon": -90.5770967
+  },
+  "Riverside, CA": {
+    "lat": 33.9824949,
+    "lon": -117.374238
+  },
+  "Lewisburg, TN": {
+    "lat": 35.4492404,
+    "lon": -86.7888887
+  },
+  "Costa Mesa, CA": {
+    "lat": 33.6633386,
+    "lon": -117.903317
+  },
+  "Los Angeles, CA": {
+    "lat": 34.0536909,
+    "lon": -118.242766
+  },
+  "Joplin, MO": {
+    "lat": 37.0841838,
+    "lon": -94.5133385
+  },
+  "Seattle, WA": {
+    "lat": 47.6038321,
+    "lon": -122.330062
+  },
+  "Anaheim, CA": {
+    "lat": 33.8347516,
+    "lon": -117.911732
+  },
+  "Bartlett, IL": {
+    "lat": 41.9908485,
+    "lon": -88.1850028
+  },
+  "Sunnyvale, CA": {
+    "lat": 37.3688301,
+    "lon": -122.036349
+  },
+  "Hawthorne, CA": {
+    "lat": 33.9128272,
+    "lon": -118.3426122
+  },
+  "Brownsville, TX": {
+    "lat": 25.9024289,
+    "lon": -97.4981698
+  },
+  "McGregor, TX": {
+    "lat": 31.4367029,
+    "lon": -97.4080875
+  },
+  "Cape Canaveral, FL": {
+    "lat": 28.4513556,
+    "lon": -80.5283059
+  },
+  "San Antonio, TX": {
+    "lat": 29.4246002,
+    "lon": -98.4951405
+  },
+  "Albuquerque, NM": {
+    "lat": 35.0841034,
+    "lon": -106.650985
+  },
+  "Birmingham, AL": {
+    "lat": 33.5206824,
+    "lon": -86.8024326
+  },
+  "Burbank, CA": {
+    "lat": 34.1812089,
+    "lon": -118.307201
+  },
+  "Manville, NJ": {
+    "lat": 40.5410075,
+    "lon": -74.5875422
+  },
+  "Solano Beach, CA": {
+    "lat": 35.1623032,
+    "lon": -120.6866649
+  },
+  "Boonton, NJ": {
+    "lat": 40.9025989,
+    "lon": -74.4070971
+  },
+  "Baltimore, MD": {
+    "lat": 39.2908816,
+    "lon": -76.610759
+  },
+  "East Aurora, NY": {
+    "lat": 42.7689141,
+    "lon": -78.6177611
+  },
+  "El Segundo, CA": {
+    "lat": 33.917028,
+    "lon": -118.4156337
+  },
+  "Culver City, CA": {
+    "lat": 34.0211224,
+    "lon": -118.396466
+  },
+  "Traverse City, MI": {
+    "lat": 44.7606481,
+    "lon": -85.6165976
+  },
+  "Newbury Park, CA": {
+    "lat": 34.183671,
+    "lon": -118.91183
+  },
+  "Waltham, MA": {
+    "lat": 42.3762385,
+    "lon": -71.2355644
+  },
+  "Chula Vista, CA": {
+    "lat": 32.6400541,
+    "lon": -117.084195
+  },
+  "San Diego, CA": {
+    "lat": 32.7174202,
+    "lon": -117.162772
+  },
+  "Huntsville, AL": {
+    "lat": 34.729847,
+    "lon": -86.5859011
+  },
+  "Concord, CA": {
+    "lat": 37.9768525,
+    "lon": -122.0335624
+  },
+  "Elkton, MD": {
+    "lat": 39.6065073,
+    "lon": -75.8330934
+  },
+  "Burlington, MA": {
+    "lat": 42.5048167,
+    "lon": -71.1956111
+  },
+  "St. Louis, MO": {
+    "lat": 38.6280278,
+    "lon": -90.1910154
+  },
+  "Redmond, WA": {
+    "lat": 47.6694141,
+    "lon": -122.1238767
+  },
+  "South El Monte, CA": {
+    "lat": 34.0519548,
+    "lon": -118.0467339
+  },
+  "Chatsworth, CA": {
+    "lat": 34.2572499,
+    "lon": -118.6017022
+  },
+  "Nashville, TN": {
+    "lat": 36.1622767,
+    "lon": -86.7742984
+  },
+  "Whittier, CA": {
+    "lat": 33.9749136,
+    "lon": -118.0338664
+  },
+  "Inglewood, CA": {
+    "lat": 33.9562003,
+    "lon": -118.353132
+  },
+  "Compton, CA": {
+    "lat": 33.894927,
+    "lon": -118.226624
+  },
+  "Chicago, IL": {
+    "lat": 41.8755616,
+    "lon": -87.6244212
+  },
+  "Fullerton, CA": {
+    "lat": 33.8708215,
+    "lon": -117.929416
+  },
+  "Harrisburg, PA": {
+    "lat": 40.2663107,
+    "lon": -76.8861122
+  },
+  "Waterbury, CT": {
+    "lat": 41.5538091,
+    "lon": -73.0438362
+  },
+  "Westbury, L. I., NY": {
+    "lat": 40.6382525,
+    "lon": -74.1037484
+  },
+  "Watertown, MA": {
+    "lat": 42.3652576,
+    "lon": -71.1843234
+  },
+  "Pasadena, CA": {
+    "lat": 34.1476507,
+    "lon": -118.144155
+  },
+  "Paramount, CA": {
+    "lat": 33.898917,
+    "lon": -118.171005
+  },
+  "New York, NY": {
+    "lat": 40.7127281,
+    "lon": -74.0060152
+  },
+  "Gardena, CA": {
+    "lat": 33.8815601,
+    "lon": -118.2935879
+  },
+  "Orlando, FL": {
+    "lat": 28.5421218,
+    "lon": -81.379045
+  },
+  "Plainview, L. I., NY": null,
+  "Montebello, CA": {
+    "lat": 34.0159398,
+    "lon": -118.111975
+  },
+  "Bayshore, L. I., NY": null,
+  "Hollywood, CA": {
+    "lat": 34.0980031,
+    "lon": -118.329523
+  },
+  "Northridge, CA": {
+    "lat": 34.2345615,
+    "lon": -118.5369316
+  },
+  "Natoma, CA": {
+    "lat": 38.6549041,
+    "lon": -121.1813362
+  },
+  "Glendale, CA": {
+    "lat": 34.1469416,
+    "lon": -118.2478471
+  },
+  "Minneapolis, MN": {
+    "lat": 44.9772995,
+    "lon": -93.2654692
+  },
+  "Waterford, NY": {
+    "lat": 42.7925778,
+    "lon": -73.6812293
+  },
+  "Durate, CA": {
+    "lat": -4.2124382,
+    "lon": -44.7796446
+  },
+  "Pomona, CA": {
+    "lat": 34.0553813,
+    "lon": -117.7517496
+  },
+  "Berkeley, CA": {
+    "lat": 37.8708393,
+    "lon": -122.272863
+  },
+  "Clinton, MA": {
+    "lat": 42.4212463,
+    "lon": -71.6874099
+  },
+  "Spokane, WA": {
+    "lat": 47.6571934,
+    "lon": -117.42351
+  },
+  "El Monte, CA": {
+    "lat": 34.0751571,
+    "lon": -118.036849
+  },
+  "Beverly Hills, CA": {
+    "lat": 34.0696501,
+    "lon": -118.3963062
+  },
+  "Venice, CA": {
+    "lat": 33.995044,
+    "lon": -118.4668875
+  },
+  "Santa Ana, CA": {
+    "lat": 33.7494951,
+    "lon": -117.873221
+  },
+  "San Marino, CA": {
+    "lat": 34.1215947,
+    "lon": -118.105739
+  },
+  "San Gabriel, CA": {
+    "lat": 34.0990995,
+    "lon": -118.1085554
+  },
+  "Aurora, NY": {
+    "lat": 42.7324505,
+    "lon": -78.6315537
+  },
+  "Long Beach, CA": {
+    "lat": 33.7690164,
+    "lon": -118.191604
+  },
+  "Bedford, OH": {
+    "lat": 41.39311,
+    "lon": -81.536509
+  },
+  "Philadelphia, PA": {
+    "lat": 39.9527237,
+    "lon": -75.1635262
+  },
+  "Princeton, IN": {
+    "lat": 38.355439,
+    "lon": -87.5678034
+  },
+  "Van Nuys, CA": {
+    "lat": 34.1866193,
+    "lon": -118.4486675
+  },
+  "Sidney, NY": {
+    "lat": 42.3157824,
+    "lon": -75.392776
+  },
+  "Providence, RI": {
+    "lat": 41.8239891,
+    "lon": -71.4128343
+  },
+  "Union City, PA": {
+    "lat": 41.8995001,
+    "lon": -79.8453298
+  },
+  "Great Neck, L. I., NY": null,
+  "Cleveland, OH": {
+    "lat": 41.4996574,
+    "lon": -81.6936772
+  },
+  "Lexington, MA": {
+    "lat": 42.4473175,
+    "lon": -71.2245003
+  },
+  "Detroit, MI": {
+    "lat": 42.3315509,
+    "lon": -83.0466403
+  },
+  "Santa Monica, CA": {
+    "lat": 34.0194704,
+    "lon": -118.491227
+  },
+  "Worcester, MA": {
+    "lat": 42.2625621,
+    "lon": -71.8018877
+  },
+  "Andover, MA": {
+    "lat": 42.65717,
+    "lon": -71.1408776
+  },
+  "Paramus, NJ": {
+    "lat": 40.9452911,
+    "lon": -74.0735899
+  },
+  "St. Petersburg, FL": {
+    "lat": 27.7700475,
+    "lon": -82.6359078
+  },
+  "San Carlos, CA": {
+    "lat": 37.504936,
+    "lon": -122.261823
+  },
+  "Foxboro, MA": {
+    "lat": 42.0953545,
+    "lon": -71.2616265
+  },
+  "Framingham, MA": {
+    "lat": 42.2773177,
+    "lon": -71.4165905
+  },
+  "Linden, NJ": {
+    "lat": 40.6220478,
+    "lon": -74.2445902
+  },
+  "Windsor Locks, CT": {
+    "lat": 41.9312103,
+    "lon": -72.6313849
+  },
+  "Falls Church, VA": {
+    "lat": 38.882334,
+    "lon": -77.1710914
+  },
+  "Scottsdale, AZ": {
+    "lat": 33.4942189,
+    "lon": -111.926018
+  },
+  "Tulsa, OK": {
+    "lat": 36.1563122,
+    "lon": -95.9927516
+  },
+  "Norwood, MA": {
+    "lat": 42.194543,
+    "lon": -71.1994976
+  },
+  "Norwalk, CT": {
+    "lat": 41.1175966,
+    "lon": -73.4078968
+  },
+  "Union, NJ": {
+    "lat": 40.6652251,
+    "lon": -74.3045277
+  },
+  "Calabasas, CA": {
+    "lat": 34.1446643,
+    "lon": -118.644097
+  },
+  "Bristol, TN": {
+    "lat": 36.5945034,
+    "lon": -82.1885212
+  },
+  "Roseland, NJ": {
+    "lat": 40.8206555,
+    "lon": -74.2937595
+  },
+  "Menlo Park, CA": {
+    "lat": 37.4519671,
+    "lon": -122.177992
+  },
+  "Palo Alto, CA": {
+    "lat": 37.4443293,
+    "lon": -122.1598465
+  },
+  "Oxnard, CA": {
+    "lat": 34.1976308,
+    "lon": -119.180381
+  },
+  "Monterey Park, CA": {
+    "lat": 34.051522,
+    "lon": -118.129807
+  },
+  "San Fernando, CA": {
+    "lat": 34.28497,
+    "lon": -118.437652
+  },
+  "Banning, CA": {
+    "lat": 33.9255685,
+    "lon": -116.875289
+  },
+  "El Cajon, CA": {
+    "lat": 32.7947731,
+    "lon": -116.962526
+  },
+  "So. Pasadena, CA": {
+    "lat": 34.1476507,
+    "lon": -118.144155
+  },
+  "South Gate, CA": {
+    "lat": 33.9463456,
+    "lon": -118.200981
+  },
+  "Santa Fe Springs, CA": {
+    "lat": 33.9480787,
+    "lon": -118.0691499
+  },
+  "Broadview, IL": {
+    "lat": 41.863965,
+    "lon": -87.8533732
+  },
+  "Norwalk, CA": {
+    "lat": 33.9092802,
+    "lon": -118.0849169
+  },
+  "Indianapolis, IN": {
+    "lat": 39.7683331,
+    "lon": -86.1583502
+  },
+  "Vernon, CA": {
+    "lat": 34.007135,
+    "lon": -118.22525
+  },
+  "Rockford, IL": {
+    "lat": 42.2713945,
+    "lon": -89.093966
+  },
+  "Batavia, IL": {
+    "lat": 41.8500284,
+    "lon": -88.3125738
+  },
+  "Norwich, NY": {
+    "lat": 42.5311809,
+    "lon": -75.5235149
+  },
+  "North Hollywood, CA": {
+    "lat": 34.1649502,
+    "lon": -118.374752
+  },
+  "Dover, NJ": {
+    "lat": 40.883988,
+    "lon": -74.5621025
+  },
+  "Huntington, WV": {
+    "lat": 38.4192496,
+    "lon": -82.445154
+  },
+  "Louisville, KY": {
+    "lat": 38.2542376,
+    "lon": -85.759407
+  },
+  "Sun Valley, CA": {
+    "lat": 34.2204227,
+    "lon": -118.3878945
+  },
+  "Rockaway, NJ": {
+    "lat": 40.9012101,
+    "lon": -74.5143232
+  },
+  "Pacoima, CA": {
+    "lat": 34.2625025,
+    "lon": -118.427027
+  },
+  "Kokomo, IN": {
+    "lat": 40.4864444,
+    "lon": -86.1336351
+  },
+  "Albany, CA": {
+    "lat": 37.8871621,
+    "lon": -122.298351
+  },
+  "N. Grafton, MA": {
+    "lat": 42.2335137,
+    "lon": -71.7079352
+  }
+}

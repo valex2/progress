@@ -1,0 +1,9 @@
+organization,city,state,program,parent_org,org_type,contribution,lat,lon,source
+"SpaceX Headquarters and Factory","Hawthorne","CA","Starship","SpaceX","SpaceX facility","Company headquarters, Starship design, engineering, avionics, and system integration",,,https://www.spacex.com/
+"Starbase Launch and Production Complex","Brownsville","TX","Starship","SpaceX","SpaceX facility","Primary Starship and Super Heavy manufacturing, vehicle integration, and launch operations",,,https://www.nasa.gov/humans-in-space/commercial-space/spacewalks-and-spaceships/nasa-and-spacex-update-on-starship/
+"Rocket Development and Test Facility","McGregor","TX","Starship","SpaceX","SpaceX facility","Raptor engine development, testing, and qualification",,,https://www.spacex.com/vehicles/starship/
+"Roberts Road Starship Complex","Cape Canaveral","FL","Starship","SpaceX","SpaceX facility","Starship production facility and integration center at Kennedy Space Center",,,https://blogs.nasa.gov/commercialcrew/2022/08/17/spacex-expands-facilities-at-kennedy-space-center/
+"Launch Complex 39A Starship Infrastructure","Cape Canaveral","FL","Starship","SpaceX","Launch pad","Starship launch pad development with tower and mechanical arms at Kennedy Space Center",,,https://www.nasa.gov/kennedy/
+"Starship Heat Shield Tile Factory","Cape Canaveral","FL","Starship","SpaceX","SpaceX facility","Manufacturing facility for Starship thermal protection system tiles",,,https://www.floridatoday.com/story/tech/science/space/2024/01/15/spacex-starship-heat-shield-tiles-cape-canaveral/72233949007/
+"Alpha Building Corporation","San Antonio","TX","Starship","External","External contractor","General contractor for civil construction and infrastructure at Starbase",,,https://www.courthousenews.com/contractor-says-spacex-stiffed-it-on-2-7-million-for-starbase-construction/
+

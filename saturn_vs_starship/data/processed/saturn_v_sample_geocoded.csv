@@ -1,0 +1,16 @@
+organization,city,state,program,parent_org,org_type,contribution,lat,lon,source
+Aeroquip Corp.,Jackson,MI,Saturn V,Boeing,Subcontractor,"Couplings, pneumatic, and hydraulic hoses",42.2416466,-84.425589,https://history.nasa.gov/SP-4206/app-e.html
+Aircraft Products,Dallas,TX,Saturn V,Boeing,Subcontractor,Machined parts,32.7762719,-96.7968559,https://history.nasa.gov/SP-4206/app-e.html
+AiResearch Manufacturing Co.,Phoenix,AZ,Saturn V,Boeing,Subcontractor,Valves,33.4484367,-112.074141,https://history.nasa.gov/SP-4206/app-e.html
+"Applied Dynamics, Inc.",Ann Arbor,MI,Saturn V,Boeing,Subcontractor,Analog computers,42.2813722,-83.7484616,https://history.nasa.gov/SP-4206/app-e.html
+"Arrowhead Products, Div. of Federal-Mogul Corp.",Los Alamitos,CA,Saturn V,Boeing,Subcontractor,Ducts,33.8038865,-118.0772433,https://history.nasa.gov/SP-4206/app-e.html
+"The Bendix Corp., Pioneer-Central Div.",Davenport,IA,Saturn V,Boeing,Subcontractor,Loading systems and cutoff sensors,41.5235808,-90.5770967,https://history.nasa.gov/SP-4206/app-e.html
+"Bourns, Inc. Instrument Div.",Riverside,CA,Saturn V,Boeing,Subcontractor,Pressure transducers,33.9824949,-117.374238,https://history.nasa.gov/SP-4206/app-e.html
+"Brown Engineering Co., Inc.",Lewisburg,TN,Saturn V,Boeing,Subcontractor,Multiplexer equipment,35.4492404,-86.7888887,https://history.nasa.gov/SP-4206/app-e.html
+The J. C. Carter Co.,Costa Mesa,CA,Saturn V,Boeing,Subcontractor,Solenoid valves,33.6633386,-117.903317,https://history.nasa.gov/SP-4206/app-e.html
+Consolidated Controls Corp.,Los Angeles,CA,Saturn V,Boeing,Subcontractor,"Pressure switches, transducers, and valves",34.0536909,-118.242766,https://history.nasa.gov/SP-4206/app-e.html
+"The Eagle-Picher Co., Chemical and Metals Div.",Joplin,MO,Saturn V,Boeing,Subcontractor,Batteries,37.0841838,-94.5133385,https://history.nasa.gov/SP-4206/app-e.html
+Electro Development Corp.,Seattle,WA,Saturn V,Boeing,Subcontractor,AC and DC amplifiers,47.6038321,-122.330062,https://history.nasa.gov/SP-4206/app-e.html
+Flexible Tubing Corp.,Anaheim,CA,Saturn V,Boeing,Subcontractor,Ducts,33.8347516,-117.911732,https://history.nasa.gov/SP-4206/app-e.html
+"Flexonics, Div. of Calumet and Hecla, Inc.",Bartlett,IL,Saturn V,Boeing,Subcontractor,Ducts,41.9908485,-88.1850028,https://history.nasa.gov/SP-4206/app-e.html
+"General Precision, Inc. Link Ordnance Div.",Sunnyvale,CA,Saturn V,Boeing,Subcontractor,Propellant dispersion systems,37.3688301,-122.036349,https://history.nasa.gov/SP-4206/app-e.html
